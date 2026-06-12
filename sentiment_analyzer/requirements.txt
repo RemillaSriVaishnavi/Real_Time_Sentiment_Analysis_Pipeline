@@ -1,0 +1,4 @@
+google-cloud-pubsub>=2.15.0
+google-cloud-logging>=3.4.0
+functions-framework==3.*
+nltk>=3.9.1
